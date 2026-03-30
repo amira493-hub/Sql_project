@@ -28,6 +28,7 @@ create schema sales;
 --go
 --create schema production;
 
+
 --CREATE TABLES
 
 create table customer (
@@ -41,19 +42,6 @@ create table customer (
 	state varchar(20) not null,
 	zip_code char(5) not null check(len(zip_code) = 5)
 );
-
---insert into customer
---values('Amira', 'Ahmed', '01006002981', 'a@ara', '12 hassan', 'cairo', 'cairo', '13945', '66')
-
---alter table customer
---ADD CONSTRAINT DF_Customer_Age DEFAULT 0 FOR age;
-
---use store
---alter table customer
---drop column first_name
---add  first_name varchar(20)
---add constraint first_name 
---unique(first_name);
 
 
 create table orders (
